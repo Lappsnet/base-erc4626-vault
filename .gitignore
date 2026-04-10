@@ -1,0 +1,12 @@
+# Foundry
+/out
+/cache
+/broadcast/**/dry-run
+.env
+
+# Coverage
+lcov.info
+coverage/
+
+# Node (if any scripts)
+node_modules/
